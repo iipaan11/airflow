@@ -1,0 +1,68 @@
+{
+  "latitude": 13.75,
+  "longitude": 100.5,
+  "generationtime_ms": 0.15652179718017578,
+  "utc_offset_seconds": 25200,
+  "timezone": "Asia/Bangkok",
+  "timezone_abbreviation": "GMT+7",
+  "elevation": 4.0,
+  "daily_units": {
+    "time": "iso8601",
+    "temperature_2m_max": "°C",
+    "temperature_2m_min": "°C",
+    "apparent_temperature_max": "°C",
+    "apparent_temperature_min": "°C",
+    "precipitation_sum": "mm",
+    "rain_sum": "mm",
+    "windspeed_10m_max": "km/h",
+    "winddirection_10m_dominant": "°",
+    "sunrise": "iso8601",
+    "sunset": "iso8601"
+  },
+  "daily": {
+    "time": [
+      "2025-10-04",
+      "2025-10-05"
+    ],
+    "temperature_2m_max": [
+      30.2,
+      31.1
+    ],
+    "temperature_2m_min": [
+      25.4,
+      25.8
+    ],
+    "apparent_temperature_max": [
+      36.3,
+      38.5
+    ],
+    "apparent_temperature_min": [
+      30.9,
+      32.3
+    ],
+    "precipitation_sum": [
+      15.8,
+      3.1
+    ],
+    "rain_sum": [
+      0.0,
+      0.0
+    ],
+    "windspeed_10m_max": [
+      6.2,
+      7.5
+    ],
+    "winddirection_10m_dominant": [
+      160,
+      182
+    ],
+    "sunrise": [
+      "2025-10-04T06:07",
+      "2025-10-05T06:07"
+    ],
+    "sunset": [
+      "2025-10-04T18:05",
+      "2025-10-05T18:05"
+    ]
+  }
+}
